@@ -1,0 +1,60 @@
+AFRIKAANS	South Africa	gelukkige nuwejaar / voorspoedige nuwejaar
+AKPOSSO	Togo, Ghana	ilufio ètussé
+ALBANIAN	Albania, Kosovo, Macedonia	Gëzuar vitin e ri
+ALSATIAN	France (Alsace)	e glëckliches nëies / güets nëies johr
+ANTILLEAN CREOLE	France (French Antilles)	bon lanné
+ARABIC	Maghreb, Near East	عام سعيد (aam saiid) / sana saiida
+ARMENIAN	Armenia, Armenian Highlands	շնորհավոր Նոր տարի (shnorhavor nor tari)
+ATIKAMEKW	Canada (Quebec)	amokitanone
+AZERBAIJANI	Azerbaijan, Russia (Dagestan), Iran	yeni iliniz mübarək
+BAMBARA	Mali	aw ni san'kura / bonne année
+BASAA	Cameroon	nwii lam / ngand nwii lam
+BASQUE	Spain, France	urte berri on
+BELARUSIAN	Belarus	З новым годам (Z novym hodam)
+BENGALI	Bangladesh, India	shuvo noboborsho
+BERBER	Algeria, Mali, Niger	assugas amegaz
+BETI	Cameroon, Republic of the Congo, Equatorial Guinea, Gabon, São Tomé and Príncipe	mbembe mbu
+BHOJPURI	India, Nepal	nauka sal mubarak hoe
+BOBO	Burkina Faso, Mali	bonne année
+BOSNIAN	Bosnia and Herzegovina, Serbia, Montenegro, Kosovo	sretna nova godina
+BRETON	France (Bretagne)	bloavezh mat / bloavez mad
+BULGARIAN	Bulgaria, Turkey, Romania	честита нова година (chestita nova godina)
+BURMESE	Myanmar	hnit thit ku mingalar pa
+CANTONESE	China (Guangdong, Hong Kong, Macau)	sun lin fi lok / kung hé fat tsoi
+CATALAN	Spain (Catalonia, Balearic Islands, Valencia), Andorra, France	bon any nou
+CEBUANO	Philippines	malipayong bag-ong tuig
+CHINESE (MANDARIN)	China, Taiwan, Singapore	新年快乐 (xin nian kuai le) / 新年好 (xin nian hao)
+CORNISH	UK (Cornwall)	bledhen nowedh da
+CORSICAN	France (Corse), Italy (Sardiania)	pace è salute
+CROATIAN	Croatia, Bosnia and Herzegovina	sretna nova godina
+CZECH	Czech Republic	šťastný nový rok
+DANISH	Denmark, Germany (Southern Schleswig), Greenland, Faroe Islands	godt nytår
+DUALA	Cameroon	mbu mwa bwam
+DUTCH	Netherlands, Belgium, Suriname	gelukkig nieuw jaar
+ENGLISH	UK, Ireland, USA, Canada, Australia, New Zealand, South Africa	happy new year
+ESPERANTO	[constructed language]	feliĉan novan jaron
+ESTONIAN	Estonia	head uut aastat
+EWE	Ghana, Togo	eƒé bé dzogbenyui nami
+EWONDO	Cameroon	mbembe mbu
+FANG	Equatorial Guinea, Gabon	bamba mbou
+FAROESE	Faroe Islands, Denmark	gott nýggjár
+FILIPINO	Philippines	manigong bagong taon
+FINNISH	Finland, Sweden	onnellista uutta vuotta
+FLEMISH	Belgium (Flanders)	gelukkig nieuwjaar
+FON	Benin	kudo xwe yoyo (to 1 person) / mikudo xwe yoyo (several persons)
+FRENCH	France, Canada (Quebec), Belgium (Wallonia), Switzerland (Romandie), Monaco, Luxembourg	bonne année
+FRISIAN	Netherlands, Germany	lokkich nijjier
+FRIULAN	Italy (Friuli)	bon an
+FULA	Africa (Sahel and West Africa)	dioul mo wouri
+GALICIAN	Spain (Galicia)	feliz ano novo
+GEORGIAN	Georgia	გილოცავთ ახალ წელს (gilocavt akhal tsels)
+GERMAN	Germany, Austria, Switzerland, Italy (South Tyrol), Belgium, Liechtenstein, Luxembourg	Frohes neues Jahr / prosit Neujahr
+GREEK	Greece, Cyprus	Καλή Χρονιά (kali chronia / kali xronia) / Ευτυχισμένος ο Καινούριος Χρόνος (eutichismenos o kainourgios chronos)
+GUARANI	Paraguay	rogüerohory año nuévo-re
+GUJARATI	India (Gujarat)	sal mubarak / nootan varshabhinandan
+HAITIAN CREOLE	Haiti	bònn ané
+HAUSA	Nigeria, Niger, Ghana	barka da sabuwar shekara
+HAWAIIAN	USA (Hawaii)	hauoli makahiki hou
+HEBREW	Israel	שנה טובה (shana tova)
+HERERO	Namibia	ombura ombe ombua
+HINDI	India	nav varsh ki subhkamna
